@@ -17,6 +17,12 @@ const MobileMenu = ({ menuOpen, setMenuOpen }) => {
             <a href="#about" className={`text-2xl font-semibold text-white my-4 transform transition-transform duration-300 ${menuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`} onClick={() => setMenuOpen(false)}>
                 About
             </a>
+            <a href="#experience" className={`text-2xl font-semibold text-white my-4 transform transition-transform duration-300 ${menuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`} onClick={() => setMenuOpen(false)}>
+                Experience
+            </a>
+            <a href="#certifications" className={`text-2xl font-semibold text-white my-4 transform transition-transform duration-300 ${menuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`} onClick={() => setMenuOpen(false)}>
+                Certifications
+            </a>
             <a href="#projects" className={`text-2xl font-semibold text-white my-4 transform transition-transform duration-300 ${menuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"}`} onClick={() => setMenuOpen(false)}>
                 Projects
             </a>
