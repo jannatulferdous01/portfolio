@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './App.css';
 import "./index.css";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import LoadingScreen from './components/LoadingScreen';
 import Navbar from './components/Navbar';
 import MobileMenu from './components/MobileMenu';
@@ -28,6 +29,7 @@ function App() {
         <Projects />
         <Contact />
       </div>
+      <SpeedInsights />
     </>
   );
 };
